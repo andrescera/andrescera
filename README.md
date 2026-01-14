@@ -1,7 +1,5 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Rajdhani&weight=700&size=55&duration=2500&pause=1000&color=0FF0FC&center=true&vCenter=true&repeat=false&width=450&height=80&lines=ANDRES+CERA" alt="Header" /></a>
-
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=800&color=bf00ff&center=true&vCenter=true&repeat=true&width=500&height=50&lines=Building+the+future+of+AI+training+at+FleetAI;Solo+builder+behind+CeraLive+%E2%80%94+control+layer+for+live+video" alt="Tagline" /></a>
 
 <br/>
@@ -11,15 +9,11 @@
 
 </div>
 
----
-
 ### // Working At
 
 **[ FleetAI ]** · [fleetai.com](https://fleetai.com)
 
 Building training environments for AI agents at scale.
-
----
 
 ### // Building
 
@@ -48,8 +42,6 @@ Building training environments for AI agents at scale.
 </tr>
 </table>
 
----
-
 ### // Favorites
 
 <div align="center">
@@ -62,8 +54,6 @@ Building training environments for AI agents at scale.
 ![Biome](https://img.shields.io/badge/Biome-0a0a0a?style=for-the-badge&logo=biome&logoColor=ff00a0)
 
 </div>
-
----
 
 <div align="center">
 
