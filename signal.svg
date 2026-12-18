@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 216">
+  <title>ceralive.tv — I build for the moment the Wi‑Fi drops.</title>
+  <defs>
+    <linearGradient id="signal">
+      <stop offset=".1" stop-color="#47f4ed" stop-opacity="0"/>
+      <stop offset=".28" stop-color="#47f4ed"/>
+      <stop offset=".62" stop-color="#8385ff"/>
+      <stop offset=".88" stop-color="#e254ff"/>
+    </linearGradient>
+    <path id="wave" d="M440 108 C550 108 550 35 615 108 S695 240 751 108 S837 70 970 108"/>
+    <g id="band">
+      <use xlink:href="#wave"/>
+      <use xlink:href="#wave" transform="rotate(1 675 108)"/>
+      <use xlink:href="#wave" transform="rotate(2 675 108)"/>
+      <use xlink:href="#wave" transform="rotate(3 675 108)"/>
+      <use xlink:href="#wave" transform="rotate(4 675 108)"/>
+    </g>
+  </defs>
+  <rect width="900" height="216" fill="#0b0b1c"/>
+  <g transform="translate(65 21.6) scale(.92 .8)" fill="none" stroke="url(#signal)" stroke-width="1.4">
+    <use xlink:href="#band" transform="rotate(-15 675 108)"/>
+    <use xlink:href="#band" transform="rotate(-10 675 108)"/>
+    <use xlink:href="#band" transform="rotate(-5 675 108)"/>
+    <use xlink:href="#band"/>
+    <use xlink:href="#band" transform="rotate(5 675 108)"/>
+    <use xlink:href="#band" transform="rotate(10 675 108)"/>
+    <use xlink:href="#band" transform="rotate(15 675 108)"/>
+  </g>
+  <path d="M19 40V19H40 M19 176V197H40 M860 19H881V40 M860 197H881V176" fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="2"/>
+  <g fill="#fafaff" font-family="Arial, sans-serif">
+    <text x="44" y="122" font-weight="700" font-size="99" letter-spacing="-3.5">ceralive<tspan fill="#47f4ed">.tv</tspan></text>
+    <text x="48" y="165" font-size="25">I build for the moment the Wi-Fi drops.</text>
+  </g>
+</svg>
