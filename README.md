@@ -1,4 +1,4 @@
-<h1><a href="https://ceralive.tv/"><img src="./signal.svg" width="100%" alt="ceralive.tv — I build for the moment the Wi‑Fi drops."></a></h1>
+<h1><a href="https://ceralive.tv/"><img src="./ground-control.svg" width="100%" alt="ceralive.tv — I build for the moment the Wi‑Fi drops."></a></h1>
 
 I’m Andres Cera, the solo developer behind **[CeraLive](https://github.com/CERALIVE)**. I build tools that help streamers stay live as they move between Wi‑Fi and cellular coverage.
 
